@@ -1,0 +1,1 @@
+Technology logo assets: Devicon (https://github.com/devicons/devicon), Simple Icons (https://github.com/simple-icons/simple-icons), SVG Logos (https://github.com/gilbarbara/logos). Logos belong to their respective owners and identify technologies; no endorsement implied.
